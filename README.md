@@ -2,6 +2,10 @@
 
 ## Projects
 
+[![Open EverHub](assets/mono-everhub.svg)](https://github.com/e3vver/EverHub)
+
+**EverHub** sorts Windows downloads into folders using visual rules built with Rust and Slint.
+
 [![Open TermFX](assets/mono-termfx.svg)](https://github.com/e3vver/TermFX)
 
 **TermFX** is a Rust renderer for interactive terminal apps, with a native C ABI.
