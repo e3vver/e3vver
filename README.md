@@ -1,4 +1,4 @@
-![e3vver / Full-stack developer. Violet and mint contours that slowly change shape.](assets/signal.svg)
+![𝙴𝚟𝚎𝚛 / Full-stack developer. Drifting charcoal mist and sparse particles.](assets/signal.svg)
 
 ## Projects
 
