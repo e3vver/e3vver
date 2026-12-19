@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="150" viewBox="0 0 220 150">
+  <title>TermFX</title>
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r=".9" fill="#56565d"/></pattern>
+    <linearGradient id="light" x2="0" y2="1"><stop stop-color="#535359"/><stop offset="1" stop-color="#252529"/></linearGradient>
+  </defs>
+  <rect width="220" height="150" rx="13" fill="#141416"/>
+  <g><rect x="25" y="14" width="170" height="78" rx="7" fill="#111114" stroke="#888"/><path d="M25 30H195M36 22h3m4 0h3m4 0h3" stroke="#888" stroke-width="2"/><path d="M40 45l9 7-9 7m14 0h12" stroke="white" stroke-width="2.5" fill="none"/><path d="M85 79v-6" stroke="#eee" stroke-opacity="0.4" stroke-width="5" stroke-dasharray="4 2"/><path d="M93 79v-18" stroke="#eee" stroke-opacity="0.6000000000000001" stroke-width="5" stroke-dasharray="4 2"/><path d="M101 79v-12" stroke="#eee" stroke-opacity="0.5" stroke-width="5" stroke-dasharray="4 2"/><path d="M109 79v-30" stroke="#eee" stroke-opacity="0.8" stroke-width="5" stroke-dasharray="4 2"/><path d="M117 79v-42" stroke="#eee" stroke-opacity="1" stroke-width="5" stroke-dasharray="4 2"/><path d="M125 79v-24" stroke="#eee" stroke-opacity="0.7" stroke-width="5" stroke-dasharray="4 2"/><path d="M133 79v-12" stroke="#eee" stroke-opacity="0.5" stroke-width="5" stroke-dasharray="4 2"/><path d="M141 79v-24" stroke="#eee" stroke-opacity="0.7" stroke-width="5" stroke-dasharray="4 2"/><path d="M149 79v-36" stroke="#eee" stroke-opacity="0.9000000000000001" stroke-width="5" stroke-dasharray="4 2"/><path d="M157 79v-18" stroke="#eee" stroke-opacity="0.6000000000000001" stroke-width="5" stroke-dasharray="4 2"/><path d="M165 79v-30" stroke="#eee" stroke-opacity="0.8" stroke-width="5" stroke-dasharray="4 2"/><path d="M173 79v-12" stroke="#eee" stroke-opacity="0.5" stroke-width="5" stroke-dasharray="4 2"/></g>
+  <path d="M0 105H220" stroke="#404046"/>
+  <text x="15" y="134" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="white">TermFX</text>
+  <path d="M188 134l13-13m-12 0h12v12" stroke="#ddd" fill="none" stroke-width="2"/>
+</svg>

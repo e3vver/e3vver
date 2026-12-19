@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="150" viewBox="0 0 220 150">
+  <title>EverEngine</title>
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r=".9" fill="#56565d"/></pattern>
+    <linearGradient id="light" x2="0" y2="1"><stop stop-color="#535359"/><stop offset="1" stop-color="#252529"/></linearGradient>
+  </defs>
+  <rect width="220" height="150" rx="13" fill="#141416"/>
+  <g><circle cx="143" cy="36" r="21" fill="#eee"/><path d="M-5 49 C60 -21 90 104 158 49 Q190 19 225 43 V105H-5Z" fill="#1a1a1e" stroke="#aaa" stroke-width=".8"/><path d="M-5 52 C60 -17 90 105 158 52 Q190 24 225 47 V105H-5Z" fill="#1a1a1e" stroke="#aaa" stroke-width=".8"/><path d="M-5 55 C60 -13 90 106 158 55 Q190 29 225 51 V105H-5Z" fill="#1a1a1e" stroke="#aaa" stroke-width=".8"/><path d="M-5 58 C60 -9 90 107 158 58 Q190 34 225 55 V105H-5Z" fill="#1a1a1e" stroke="#aaa" stroke-width=".8"/><path d="M-5 61 C60 -5 90 108 158 61 Q190 39 225 59 V105H-5Z" fill="#1a1a1e" stroke="#aaa" stroke-width=".8"/><path d="M-5 64 C60 -1 90 109 158 64 Q190 44 225 63 V105H-5Z" fill="#1a1a1e" stroke="#aaa" stroke-width=".8"/><path d="M-5 67 C60 3 90 110 158 67 Q190 49 225 67 V105H-5Z" fill="#1a1a1e" stroke="#aaa" stroke-width=".8"/><path d="M-5 70 C60 7 90 111 158 70 Q190 54 225 71 V105H-5Z" fill="#1a1a1e" stroke="#aaa" stroke-width=".8"/><path d="M-5 73 C60 11 90 112 158 73 Q190 59 225 75 V105H-5Z" fill="#1a1a1e" stroke="#aaa" stroke-width=".8"/><path d="M-5 76 C60 15 90 113 158 76 Q190 64 225 79 V105H-5Z" fill="#1a1a1e" stroke="#aaa" stroke-width=".8"/><path d="M-5 79 C60 19 90 114 158 79 Q190 69 225 83 V105H-5Z" fill="#1a1a1e" stroke="#aaa" stroke-width=".8"/><path d="M-5 82 C60 23 90 115 158 82 Q190 74 225 87 V105H-5Z" fill="#1a1a1e" stroke="#aaa" stroke-width=".8"/><path d="M-5 85 C60 27 90 116 158 85 Q190 79 225 91 V105H-5Z" fill="#1a1a1e" stroke="#aaa" stroke-width=".8"/><path d="M-5 88 C60 31 90 117 158 88 Q190 84 225 95 V105H-5Z" fill="#1a1a1e" stroke="#aaa" stroke-width=".8"/><path d="M28 19h10m-5-5v10m149 4h6m-3-3v6" stroke="white"/></g>
+  <path d="M0 105H220" stroke="#404046"/>
+  <text x="15" y="134" font-family="Consolas,monospace" font-size="18" font-weight="700" fill="white">EverEngine</text>
+  <path d="M188 134l13-13m-12 0h12v12" stroke="#ddd" fill="none" stroke-width="2"/>
+</svg>

@@ -2,19 +2,26 @@
 
 ## Projects
 
-[![Open EverHub](assets/mono-everhub.svg)](https://github.com/e3vver/EverHub)
-
-**EverHub** sorts Windows downloads into folders using visual rules built with Rust and Slint.
-
-[![Open EverEngine](assets/mono-everengine.svg)](https://github.com/e3vver/EverEngine)
-
-**EverEngine** brings video wallpapers, interactive shaders and an animated scene editor to Windows using Rust, Slint and Direct3D 11.
-
-[![Open TermFX](assets/termfx-141416.svg)](https://github.com/e3vver/TermFX)
-
-**TermFX** is a Rust renderer for interactive terminal apps, with a native C ABI.
-
-<!-- Add new public projects here: one linked button or text link and one line about the project. -->
+<table>
+  <tr>
+    <td width="25%" valign="top">
+      <a href="https://github.com/e3vver/Drift-WM-on-Windows"><img src="assets/project-everwm.svg" width="100%" alt="EverWM"/></a>
+      <p>Spread windows across an infinite desktop. Zoom out to see the whole layout, then jump straight to any app.</p>
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://github.com/e3vver/EverEngine"><img src="assets/project-everengine.svg" width="100%" alt="EverEngine"/></a>
+      <p>Build live wallpapers from video, music, particles and shaders. Play them behind your Windows desktop icons.</p>
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://github.com/e3vver/EverHub"><img src="assets/project-everhub.svg" width="100%" alt="EverHub"/></a>
+      <p>Set visual rules once and let EverHub sort downloads in the tray. Music goes to one folder, videos to another.</p>
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://github.com/e3vver/TermFX"><img src="assets/project-termfx.svg" width="100%" alt="TermFX"/></a>
+      <p>Render images and animated GIFs inside a terminal. Build interactive apps in Rust or use the native C ABI.</p>
+    </td>
+  </tr>
+</table>
 
 [![View profile source](assets/mono-profile-source.svg)](https://github.com/e3vver/e3vver)
 [![Browse all public repositories](assets/mono-all-repositories.svg)](https://github.com/e3vver?tab=repositories)
