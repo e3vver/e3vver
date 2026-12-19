@@ -6,6 +6,10 @@
 
 **EverHub** sorts Windows downloads into folders using visual rules built with Rust and Slint.
 
+[![Open EverEngine](assets/mono-everengine.svg)](https://github.com/e3vver/EverEngine)
+
+**EverEngine** brings video wallpapers, interactive shaders and an animated scene editor to Windows using Rust, Slint and Direct3D 11.
+
 [![Open TermFX](assets/termfx-141416.svg)](https://github.com/e3vver/TermFX)
 
 **TermFX** is a Rust renderer for interactive terminal apps, with a native C ABI.
